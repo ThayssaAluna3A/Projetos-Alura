@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hariel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="R.css" />
+  <style>
+    :root {
+      --cor-primaria: #1E3A8A;
+      --cor-secundaria: #F59E0B;
+      --cor-complementar: #EF4444;
+      --cor-fundo: #F3F4F6;          
+      --cor-texto: #111827;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      color: var(--cor-texto);
+      background-color: var(--cor-fundo);
+    }
+
+    h1, h2, h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      color: var(--cor-primaria);
+    }
+
+    header {
+      background-color: var(--cor-primaria);
+      color: #fff;
+      padding: 2rem 0;
+    }
+
+    nav .nav-link {
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav .nav-link:hover {
+      color: var(--cor-secundaria);
+    }
+
+    .btn-primary {
+      background-color: var(--cor-primaria);
+      border-color: var(--cor-primaria);
+      font-weight: 600;
+      transition: background-color 0.3s, border-color 0.3s;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--cor-secundaria);
+      border-color: var(--cor-secundaria);
+    }
+
+    .inicio-fundo {
+      background: linear-gradient(to right, rgba(30, 58, 138, 0.7), rgba(30, 58, 138, 0.3)), url('https://i.imgur.com/39qcmjm.jpeg') no-repeat center center;
+      background-size: cover;
+      border-radius: 15px;
+      padding: 2rem;
+    }
+
+    .img-inicio {
+      max-width: 400px;
+      border-radius: 15px;
+    }
+
+    .fundo-galeria {
+      background-color: #e0e7ff;
+      padding: 2rem;
+      border-radius: 15px;
+    }
+
+    .formulario {
+      background-color: #fff;
+      padding: 2rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    footer {
+      background-color: var(--cor-primaria);
+      color: #fff;
+      padding: 2rem 0;
+    }
+
+    footer i {
+      margin: 0 0.5rem;
+      font-size: 1.5rem;
+      cursor: pointer;
+      transition: color 0.3s;
+    }
+
+    footer i:hover {
+      color: var(--cor-secundaria);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container d-flex justify-content-between align-items-center">
+      <span class="fs-2 fw-bold text-uppercase" style="font-family: 'Bebas Neue', sans-serif;">Hariel</span>
+      <ul class="nav mt-3 mt-md-0">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+      <div id="acessibilidade" class="menu-acessibilidade">
+        <button id="botao-acessibilidade" class="btn btn-warning fw-bold rotacao-botao" aria-expanded="false">
+          Acessibilidade
+        </button>
+        <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+          <button id="aumentar-fonte" class="btn btn-warning fw-bold" aria-label="Aumentar fonte">A+</button>
+          <button id="diminuir-fonte" class="btn btn-warning fw-bold" aria-label="Diminuir fonte">A-</button>
+          <button id="alterna-contraste" class="btn btn-warning fw-bold" aria-label="Alternar contraste">
+            <i class="bi bi-shadows"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="container my-5">
+    <section id="inicio" class="my-5">
+      <div class="inicio-fundo d-flex flex-wrap justify-content-between align-items-center">
+        <div class="esquerda-conteudo mb-3 mb-md-0">
+          <h1 class="display-4 fst-italic fw-bold text-white">Boas-vindas a</h1>
+          <span class="fs-1 fw-bold text-white">Hariel</span>
+          <a href="#hariel" class="btn btn-primary btn-lg botao-inicio fw-semibold mt-3">Quero conhecer!</a>
+        </div>
+        <img src="https://i.imgur.com/39qcmjm.jpeg" alt="Imagem do cantor MC Hariel" title="MC Hariel" class="img-fluid img-inicio" />
+      </div>
+    </section>
+    <section id="hariel" class="my-5 pt-6 secao-hariel" tabindex="0" aria-label="Seção explicativa sobre o Hariel">
+      <div class="container d-flex flex-wrap align-items-center justify-content-center">
+        <div class="col-md-4 d-flex justify-content-center mb-4 mb-md-0">
+          <img src="https://i.imgur.com/EFqJu09.jpeg" alt="MC Hariel sorrindo" class="rounded-pill img-fluid" width="273" height="331" loading="lazy" />
+        </div>
+        <div class="col-md-6">
+          <h2>Quem é MC Hariel?</h2>
+          <p class="p-2">
+            MC Hariel é um cantor e compositor brasileiro de funk paulista, conhecido por suas letras que retratam a
+            realidade das periferias e sua versatilidade musical. Hariel conquistou o público com músicas de forte
+            impacto social e parcerias de sucesso no cenário do funk e rap.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section id="galeria" tabindex="0" aria-label="Seção de galeria de imagens">
+      <h2 class="text-center pt-5">Galeria</h2>
+      <div class="container p-3 mt-3 fundo-galeria">
+        <div class="row justify-content-center g-4">
+          <div class="col-md-4"><img src="https://i.imgur.com/NFhdlFV.jpeg" alt="MC Hariel em show" class="img-fluid rounded-5" loading="lazy" /></div>
+          <div class="col-md-4"><img src="https://i.imgur.com/a3ZpYdc.jpeg" alt="MC Hariel com microfone" class="img-fluid rounded-5" loading="lazy" /></div>
+          <div class="col-md-4"><img src="https://i.imgur.com/mFtHONy.jpeg" alt="MC Hariel nos bastidores" class="img-fluid rounded-5" loading="lazy" /></div>
+          <div class="col-md-4"><img src="https://i.imgur.com/qJQ6Tsm.jpeg" alt="MC Hariel sorrindo" class="img-fluid rounded-5" loading="lazy" /></div>
+        </div>
+      </div>
+    </section>
+    <section id="contato" tabindex="0" aria-label="Seção de contato">
+      <div class="container p-5 d-flex justify-content-center">
+        <div class="col-md-10 col-lg-8 formulario rounded-5">
+          <h2 class="mb-3">Entre em contato</h2>
+          <form>
+            <div class="form-group mb-3">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1" placeholder="Digite seu nome completo" />
+            </div>
+            <div class="form-group mb-3">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" class="form-control rounded-3 mt-1" placeholder="Digite seu email" />
+            </div>
+            <div class="form-group mb-3">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4" placeholder="Escreva sua mensagem"></textarea>
+            </div>
+            <div class="d-grid gap-2">
+              <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="text-center fst-italic">
+    <p>Acesse nossas redes:</p>
+    <i class="bi bi-whatsapp"></i>
+    <i class="bi bi-instagram"></i>
+    <i class="bi bi-tiktok"></i>
+    <p class="mt-3">Desenvolvido por Start by Alura. Projeto fictício sem fins comerciais. Feito por Thayssa lindona, beijão.</p>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
+  <script src="E.js"></script>
+</body>
+</html>

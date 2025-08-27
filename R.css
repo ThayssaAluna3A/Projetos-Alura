@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+:root {
+    --principal: #6A0DAD; 
+    --fundo-alto-contraste: #000000;
+    --texto-alto-contraste: #ffffff;
+    --link-alto-contraste: #ffd700;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.5em;
+    color: var(--principal);
+    font-style: normal;
+}
+
+header {
+    background-color: #ffffff;
+}
+
+.nav-link {
+    color: var(--principal);
+    font-weight: 600;
+}
+
+section {
+    padding-bottom: 5rem;
+}
+
+.inicio-fundo {
+    background: url('img/bg-hariel.jpg') no-repeat right;
+    background-size: cover;
+    border-radius: 80px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.img-inicio {
+    position: absolute;
+    right: 0;
+    top: 18rem;
+    width: 45rem;
+    height: auto;
+}
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.botao-inicio {
+    background-color: var(--principal);
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    width: 14em;
+    height: 3em;
+    text-align: center;
+    cursor: pointer;
+}
+
+.display-4 {
+    text-shadow: -5px 5px var(--principal);
+}
+
+#hariel {
+    position: relative;
+    padding-top: 5rem;
+    margin: 3rem 0;
+}
+
+#hariel .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+
+#galeria {
+    background-color: #FAF4F4;
+}
+
+.fundo-galeria {
+    background: url('img/fundo-rap.png') no-repeat bottom right;
+    background-size: 180px 180px;
+}
+
+#contato {
+    background: url('img/bg-hariel.jpg') no-repeat center;
+    background-size: cover;
+    padding: 4rem 0;
+}
+
+.formulario {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+}
+
+.form-control {
+    background-color: #F1EDEF;
+    border: none;
+}
+
+.formulario button {
+    background-color: var(--principal);
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 20px;
+    z-index: 1000;
+}
+
+.rotacao-botao {
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.opcoes-acessibilidade button {
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+.apresenta-lista {
+    display: none;
+}
+
+.alto-contraste {
+    background-color: var(--fundo-alto-contraste);
+    color: var(--texto-alto-contraste);
+}
+
+.alto-contraste header,
+.alto-contraste footer,
+.alto-contraste .formulario {
+    background-color: var(--fundo-alto-contraste);
+    color: var(--texto-alto-contraste);
+}
+
+.alto-contraste .nav-link {
+    color: var(--link-alto-contraste);
+}
+
+.alto-contraste .botao-inicio,
+.alto-contraste .formulario button,
+.alto-contraste .btn-primary {
+    background-color: var(--link-alto-contraste);
+    color: var(--fundo-alto-contraste);
+}
+
+.alto-contraste #hariel,
+.alto-contraste .fundo-galeria {
+    background: none;
+}
+
+.alto-contraste #galeria {
+    background-color: var(--fundo-alto-contraste);
+}
